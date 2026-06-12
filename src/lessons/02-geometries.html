@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 02 - 几何体大全</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="lesson-page">
+  <header>
+    <h1><span class="badge">02</span>几何体大全</h1>
+    <a class="edit" href="/playground.html?lesson=02-geometries">🔧 在线编辑</a>
+    <a class="back" href="/index.html">← 返回目录</a>
+  </header>
+  <main>
+    <div id="canvas-container"></div>
+    <aside class="lesson-info">
+      <h2>📚 常见几何体</h2>
+      <ul>
+        <li><code>BoxGeometry</code> 长方体</li>
+        <li><code>SphereGeometry</code> 球体</li>
+        <li><code>PlaneGeometry</code> 平面（地面/墙）</li>
+        <li><code>CylinderGeometry</code> 圆柱</li>
+        <li><code>ConeGeometry</code> 圆锥</li>
+        <li><code>TorusGeometry</code> 圆环（甜甜圈🍩）</li>
+        <li><code>TorusKnotGeometry</code> 环面纽结</li>
+        <li><code>IcosahedronGeometry</code> 二十面体</li>
+        <li><code>OctahedronGeometry</code> 八面体</li>
+        <li><code>TetrahedronGeometry</code> 四面体</li>
+        <li><code>DodecahedronGeometry</code> 十二面体</li>
+        <li><code>TubeGeometry</code> 管道（沿曲线）</li>
+      </ul>
+      <h3>💡 核心参数</h3>
+      <p>每个几何体的构造函数都有专属参数，比如球的分段数、立方体的宽高深、圆环的主半径/管半径。</p>
+      <h3>🎨 练习</h3>
+      <p>试着修改数组的某个几何体参数，看它如何变化。</p>
+    </aside>
+  </main>
+  <script type="module" src="/src/lessons/02-geometries.js"></script>
+</body>
+</html>

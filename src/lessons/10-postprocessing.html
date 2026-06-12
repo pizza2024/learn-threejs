@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 10 - 后期处理</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="lesson-page">
+  <header>
+    <h1><span class="badge">10</span>后期处理</h1>
+    <a class="edit" href="/playground.html?lesson=10-postprocessing">🔧 在线编辑</a>
+    <a class="back" href="/index.html">← 返回目录</a>
+  </header>
+  <main>
+    <div id="canvas-container"></div>
+    <aside class="lesson-info">
+      <h2>🎬 EffectComposer 管线</h2>
+      <p>把多个"滤镜"串起来：</p>
+      <pre><code>composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+composer.addPass(new UnrealBloomPass(...));</code></pre>
+      <h3>🌟 常用 Pass</h3>
+      <ul>
+        <li><code>UnrealBloomPass</code> - 泛光（让亮处发光）</li>
+        <li><code>FilmPass</code> - 胶片颗粒/扫描线</li>
+        <li><code>GlitchPass</code> - 故障风</li>
+        <li><code>OutputPass</code> - 色彩空间修正</li>
+      </ul>
+      <h3>🎬 你会看到</h3>
+      <p>一堆发光球体在旋转，背景是 Bloom 营造的"星云"。</p>
+    </aside>
+  </main>
+  <script type="module" src="/src/lessons/10-postprocessing.js"></script>
+</body>
+</html>

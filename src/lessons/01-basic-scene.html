@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 01 - 第一个 3D 场景</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="lesson-page">
+  <header>
+    <h1><span class="badge">01</span>第一个 3D 场景</h1>
+    <a class="edit" href="/playground.html?lesson=01-basic-scene">🔧 在线编辑</a>
+    <a class="back" href="/index.html">← 返回目录</a>
+  </header>
+  <main>
+    <div id="canvas-container"></div>
+    <aside class="lesson-info">
+      <h2>📚 核心概念</h2>
+      <p>Three.js 的三大基石：</p>
+      <ul>
+        <li><code>Scene</code> - 场景：所有 3D 物体的容器</li>
+        <li><code>Camera</code> - 相机：决定我们看到的画面</li>
+        <li><code>Renderer</code> - 渲染器：把场景画到 canvas</li>
+      </ul>
+      <h3>🎬 物体 = 几何 + 材质</h3>
+      <p><code>Geometry</code> 定义形状，<code>Material</code> 定义外观，两者组合成 <code>Mesh</code> 网格，加入场景才可见。</p>
+      <h3>🔄 动画循环</h3>
+      <p><code>requestAnimationFrame</code> 每一帧重新渲染 —— 这是 3D 应用的心跳。</p>
+      <h3>💡 你应该看到</h3>
+      <p>一个不断自转的彩色立方体，背景深色。</p>
+    </aside>
+  </main>
+  <script type="module" src="/src/lessons/01-basic-scene.js"></script>
+</body>
+</html>

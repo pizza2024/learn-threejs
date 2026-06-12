@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 07 - 加载模型</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="lesson-page">
+  <header>
+    <h1><span class="badge">07</span>加载 3D 模型</h1>
+    <a class="edit" href="/playground.html?lesson=07-gltf-loader">🔧 在线编辑</a>
+    <a class="back" href="/index.html">← 返回目录</a>
+  </header>
+  <main>
+    <div id="canvas-container"></div>
+    <aside class="lesson-info">
+      <h2>🤖 加载模型两种方式</h2>
+      <h3>1. 程序化拼装（推荐入门）</h3>
+      <p>用 Box/Sphere/Cylinder 等内置几何体组合出想要的造型 —— 体积小、可编程、完全可控。</p>
+      <h3>2. GLTFLoader（生产级）</h3>
+      <pre><code>import {{ GLTFLoader }} from 'three/addons/loaders/GLTFLoader.js';
+const loader = new GLTFLoader();
+loader.load('/models/robot.glb', (gltf) => {{
+  scene.add(gltf.scene);
+  gltf.scene.traverse(o => {{
+    if (o.isMesh) o.castShadow = true;
+  }});
+}});</code></pre>
+      <h3>📦 推荐模型格式</h3>
+      <p><b>glTF / GLB</b> 是 3D 领域的 "JPEG"，Three.js 官方力推，体积小且支持动画/材质/纹理。</p>
+    </aside>
+  </main>
+  <script type="module" src="/src/lessons/07-gltf-loader.js"></script>
+</body>
+</html>

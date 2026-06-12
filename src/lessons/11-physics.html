@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 11 - 物理模拟</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="lesson-page">
+  <header>
+    <h1><span class="badge">11</span>物理模拟</h1>
+    <a class="edit" href="/playground.html?lesson=11-physics">🔧 在线编辑</a>
+    <a class="back" href="/index.html">← 返回目录</a>
+  </header>
+  <main>
+    <div id="canvas-container"></div>
+    <aside class="lesson-info">
+      <h2>⚙️ 物理世界三件套</h2>
+      <ul>
+        <li><code>World</code> - 物理世界容器</li>
+        <li><code>Body</code> - 刚体（带质量、可运动）</li>
+        <li><code>Shape</code> - 形状（Box/Sphere/Plane…）</li>
+      </ul>
+      <h3>🔁 主循环</h3>
+      <pre><code>world.step(1/60, delta, 3);
+mesh.position.copy(body.position);
+mesh.quaternion.copy(body.quaternion);</code></pre>
+      <h3>📦 cannon-es</h3>
+      <p>Three.js 官方推荐的纯 JS 物理引擎，零依赖。</p>
+      <h3>🎬 演示</h3>
+      <p>每隔几秒从空中扔下一波方块，与地面碰撞堆叠。</p>
+    </aside>
+  </main>
+  <script type="module" src="/src/lessons/11-physics.js"></script>
+</body>
+</html>

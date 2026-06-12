@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>代码试练场 - Three.js 学习手册</title>
+  <link rel="stylesheet" href="/src/playground/playground.css" />
+</head>
+<body>
+  <div class="pg-header">
+    <div class="pg-header-left">
+      <a class="pg-back" href="/index.html">← 返回</a>
+      <select id="lesson-select" title="选择课程"></select>
+      <span class="pg-tip">提示：按 <kbd>Ctrl</kbd>+<kbd>Enter</kbd> 运行</span>
+    </div>
+    <div class="pg-header-right">
+      <span class="pg-status" id="status">初始化中…</span>
+      <button id="format-btn" title="格式化代码 (Shift+Alt+F)">{ } 格式化</button>
+      <button id="reset-btn" title="恢复初始代码并清空本地修改">↻ 重置</button>
+      <button id="run-btn" class="pg-primary" title="运行 (Ctrl+Enter)">▶ 运行</button>
+    </div>
+  </div>
+
+  <div class="pg-body">
+    <div class="pg-pane pg-preview-pane">
+      <div class="pg-pane-title">🎬 实时预览</div>
+      <iframe id="preview" sandbox="allow-scripts allow-same-origin"></iframe>
+    </div>
+    <div class="pg-pane pg-editor-pane">
+      <div class="pg-pane-title">⌨️ 代码编辑器 <span class="pg-pane-sub">（基于 Monaco / VS Code）</span></div>
+      <div id="editor"></div>
+    </div>
+  </div>
+
+  <!-- Monaco AMD Loader（来自 jsDelivr CDN） -->
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs/loader.js"></script>
+  <script>
+    require.config({ paths: { vs: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.45.0/min/vs' } });
+    window.__monacoReady = new Promise((resolve) => {
+      require(['vs/editor/editor.main'], () => resolve(monaco));
+    });
+  </script>
+  <script type="module" src="/src/playground.js"></script>
+</body>
+</html>

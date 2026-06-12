@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 12 - 综合实战：太阳系</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="lesson-page">
+  <header>
+    <h1><span class="badge">12</span>综合实战：可交互太阳系</h1>
+    <a class="edit" href="/playground.html?lesson=12-final-scene">🔧 在线编辑</a>
+    <a class="back" href="/index.html">← 返回目录</a>
+  </header>
+  <main>
+    <div id="canvas-container"></div>
+    <aside class="lesson-info">
+      <h2>🌌 技术点回顾</h2>
+      <ul>
+        <li>🌟 自定义 Shader 着色器（太阳）</li>
+        <li>🪐 PBR 材质 + 环境光（行星）</li>
+        <li>✨ 粒子系统（星空）</li>
+        <li>🎮 OrbitControls 相机</li>
+        <li>🌸 Bloom 后期处理</li>
+        <li>🖱️ Raycaster 射线点击</li>
+      </ul>
+      <h3>🖱️ 操作</h3>
+      <ul>
+        <li>左键拖动 - 旋转视角</li>
+        <li>滚轮 - 缩放</li>
+        <li>点击行星 - 聚焦跟随</li>
+        <li>双击空白 - 回到全景</li>
+      </ul>
+      <p id="info" style="margin-top:10px;color:#00d2ff">点击任意行星开始探索</p>
+    </aside>
+  </main>
+  <script type="module" src="/src/lessons/12-final-scene.js"></script>
+</body>
+</html>
